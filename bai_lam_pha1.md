@@ -3,7 +3,7 @@
 - **Mã đề:** 04
 - **Họ tên:**Phạm Thị Thu Hà
 - **Lớp:**CNTT3
-- **Link repository:**https://github.com/hathup23-sketch/HN-KS26-CNTT3_GDWeb_H01
+- **Link repository:**https://github.com/hathup23-sketch/HN-KS26-CNTT3_GDWeb_H01..git
 - **Hệ điều hành (Windows/macOS):**Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**Chrome
 
@@ -11,31 +11,31 @@
 
 ## 4.1. Khung trang và thẻ ngữ nghĩa
 
-- [ ] lang, viewport, title (index.html); viewport (dang-ky.html)
-- [ ] header, nav, main, footer
-- [ ] Một h1; mỗi section có h2
-- [ ] alt cho ảnh; link Facebook mở tab mới
+- [ x] lang, viewport, title (index.html); viewport (dang-ky.html)
+- [ x] header, nav, main, footer
+- [ x] Một h1; mỗi section có h2
+- [ x] alt cho ảnh; link Facebook mở tab mới
 
 ## 4.2. Bảng
 
-- [ ] caption, thead, tbody, tfoot
-- [ ] rowspan, colspan
+- [ x] caption, thead, tbody, tfoot
+- [ x] rowspan, colspan
 
 ## 4.3. Biểu mẫu
 
-- [ ] Form trong dang-ky.html: method, action, đủ các ô theo bảng
-- [ ] Form nhận tin ở chân trang
+- [ x] Form trong dang-ky.html: method, action, đủ các ô theo bảng
+- [ x] Form nhận tin ở chân trang
 
 ## 4.4. CSS cơ bản
 
-- [ ] Liên kết style.css ở 2 trang
-- [ ] body, h1, liên kết menu
+- [ x] Liên kết style.css ở 2 trang
+- [ x body, h1, liên kết menu
 - [ ] Sửa 3 lỗi ở khối SUA_LOI
 
 ## 4.5. Box Model và Position
 
-- [ ] box-sizing, .container, .card
-- [ ] .banner-caption, header dính
+- [ x] box-sizing, .container, .card
+- [ x] .banner-caption, header dính
 
 ## 4.6. Flexbox
 

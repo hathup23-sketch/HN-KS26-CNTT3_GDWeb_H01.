@@ -58,6 +58,10 @@ logo {
 
 .card {
   flex-basis: 100%;
+  padding: 1.25rem;
+  border: 1px soloid #374151;
+  border-radius: 8px;
+  background-color: #1f2937;
   /* HOAN_THIEN */
 }
 
@@ -78,29 +82,47 @@ logo {
 .site-header {
   background-color: #0b0f19;
   border-bottom: 1px solid #374151;
+  top: 0;
+  z-index: 50;
   /* HOAN_THIEN */
 }
 
 /* ===== Mục 4.6: Flexbox ===== */
 
 .header-inner {
+  justify-content: space-between;
+  text-align: center;
+  gap: 1rem;
   padding: 0.75rem 0;
   /* HOAN_THIEN */
 }
 
 .main-nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin:0;
   /* HOAN_THIEN */
 }
 
 .card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+
   /* HOAN_THIEN */
 }
 
-.stats {
+
+.stats { 
+  display: flex;
   /* HOAN_THIEN */
 }
 
 .stat {
+  flex: 1;
+  gap: 1rem;
   /* HOAN_THIEN */
 }
 
