@@ -3,7 +3,7 @@
 - **Mã đề:** 04
 - **Họ tên:**Phạm Thị Thu Hà
 - **Lớp:**CNTT3
-- **Link repository:**
+- **Link repository:**https://github.com/hathup23-sketch/HN-KS26-CNTT3_GDWeb_H01..git
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://share.gemini.google/sFQnmedG1Zcm
 
